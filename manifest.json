@@ -1,0 +1,16 @@
+{
+  "name": "Gastrónomo Pro — Costos y producción",
+  "short_name": "Gastrónomo Pro",
+  "description": "Sistema local de costeo y gestión gastronómica artesanal.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fdfcfa",
+  "theme_color": "#2c2520",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
