@@ -216,6 +216,55 @@
           "disponible": true
         }
       ]
+    },
+    {
+      "nombre": "Salsas",
+      "mensaje": "",
+      "mensaje_posicion": "antes",
+      "items": [
+        {
+          "nombre": "Bechamel",
+          "descripcion": "",
+          "precio": 2990.0,
+          "imagen": "",
+          "disponible": true
+        },
+        {
+          "nombre": "Pesto",
+          "descripcion": "",
+          "precio": 3990.0,
+          "imagen": "",
+          "disponible": true
+        },
+        {
+          "nombre": "Salsa Tomate",
+          "descripcion": "",
+          "precio": 2990.0,
+          "imagen": "",
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "nombre": "Lasagnas",
+      "mensaje": "",
+      "mensaje_posicion": "antes",
+      "items": [
+        {
+          "nombre": "Lasagna Bolognesa",
+          "descripcion": "",
+          "precio": 23990.0,
+          "imagen": "",
+          "disponible": true
+        },
+        {
+          "nombre": "Lasagna Bolognesa Vegetariana",
+          "descripcion": "",
+          "precio": 23990.0,
+          "imagen": "",
+          "disponible": true
+        }
+      ]
     }
   ],
   "moneda": {
