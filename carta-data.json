@@ -50,6 +50,41 @@
   "panel_contraste": true,
   "categorias": [
     {
+      "nombre": "Pizzas",
+      "mensaje": "🍕 ¡Más pizzas, más ahorro! 🔥 \n2 pizzas: 10% OFF \n3 o más pizzas: 20% OFF \n\nPromoción válida exclusivamente sobre el valor de las pizzas. No incluye otros productos ni servicios.",
+      "mensaje_posicion": "despues",
+      "items": [
+        {
+          "nombre": "Pizza Margarita",
+          "descripcion": "Base de salsa pomodoro, mozarella y albahaca.",
+          "precio": 6490.0,
+          "imagen": "",
+          "disponible": true
+        },
+        {
+          "nombre": "Pizza Pepperoni",
+          "descripcion": "Base de salsa pomodoro, mozarella y pepperoni.",
+          "precio": 7990.0,
+          "imagen": "",
+          "disponible": true
+        },
+        {
+          "nombre": "Pizza Tocinillo vaquero",
+          "descripcion": "Base de salsa pomodoro, mozarella, mechada, panceta y aceite de ajo.",
+          "precio": 9490.0,
+          "imagen": "",
+          "disponible": true
+        },
+        {
+          "nombre": "Pizza Tres Quesitos",
+          "descripcion": "Base de salsa pomodoro, mozarella, parmesano y queso azul.",
+          "precio": 8990.0,
+          "imagen": "",
+          "disponible": true
+        }
+      ]
+    },
+    {
       "nombre": "Pastas Rellenas",
       "mensaje": "Combinalas como prefieras:\nElige 2 pastas distintas de 1/2kg por solo $14.990",
       "mensaje_posicion": "despues",
@@ -93,41 +128,6 @@
           "nombre": "Pasta rellena de espinaca y ricotta (1/2 Kg)",
           "descripcion": "",
           "precio": 7990.0,
-          "imagen": "",
-          "disponible": true
-        }
-      ]
-    },
-    {
-      "nombre": "Pizzas",
-      "mensaje": "🍕 ¡Más pizzas, más ahorro! 🔥 \n2 pizzas: 10% OFF \n3 o más pizzas: 20% OFF \n\nPromoción válida exclusivamente sobre el valor de las pizzas. No incluye otros productos ni servicios.",
-      "mensaje_posicion": "despues",
-      "items": [
-        {
-          "nombre": "Pizza Margarita",
-          "descripcion": "Base de salsa pomodoro, mozarella y albahaca.",
-          "precio": 6490.0,
-          "imagen": "",
-          "disponible": true
-        },
-        {
-          "nombre": "Pizza Pepperoni",
-          "descripcion": "Base de salsa pomodoro, mozarella y pepperoni.",
-          "precio": 7990.0,
-          "imagen": "",
-          "disponible": true
-        },
-        {
-          "nombre": "Pizza Tocinillo vaquero",
-          "descripcion": "Base de salsa pomodoro, mozarella, mechada, panceta y aceite de ajo.",
-          "precio": 9490.0,
-          "imagen": "",
-          "disponible": true
-        },
-        {
-          "nombre": "Pizza Tres Quesitos",
-          "descripcion": "Base de salsa pomodoro, mozarella, parmesano y queso azul.",
-          "precio": 8990.0,
           "imagen": "",
           "disponible": true
         }
