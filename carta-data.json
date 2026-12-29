@@ -46,7 +46,7 @@
   "color_texto": "#1c1917",
   "color_acento": "#bd5c32",
   "tipografia": "moderna",
-  "disposicion": "lista",
+  "disposicion": "columnas",
   "panel_contraste": true,
   "categorias": [
     {
