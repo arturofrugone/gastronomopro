@@ -69,16 +69,16 @@
           "disponible": true
         },
         {
-          "nombre": "Pizza Tocinillo vaquero",
-          "descripcion": "Base de salsa pomodoro, mozarella, mechada, panceta y aceite de ajo.",
-          "precio": 9490.0,
+          "nombre": "Pizza Tres Quesitos",
+          "descripcion": "Base de salsa pomodoro, mozarella, parmesano y queso azul.",
+          "precio": 8990.0,
           "imagen": "",
           "disponible": true
         },
         {
-          "nombre": "Pizza Tres Quesitos",
-          "descripcion": "Base de salsa pomodoro, mozarella, parmesano y queso azul.",
-          "precio": 8990.0,
+          "nombre": "Pizza Tocinillo vaquero",
+          "descripcion": "Base de salsa pomodoro, mozarella, mechada, panceta y aceite de ajo.",
+          "precio": 9490.0,
           "imagen": "",
           "disponible": true
         }
@@ -90,16 +90,16 @@
       "mensaje_posicion": "despues",
       "items": [
         {
-          "nombre": "Pasta rellena de camarón y ricotta (1 Kg)",
+          "nombre": "Pasta rellena de espinaca y ricotta (1 Kg)",
           "descripcion": "",
-          "precio": 14490.0,
+          "precio": 13490.0,
           "imagen": "",
           "disponible": true
         },
         {
-          "nombre": "Pasta rellena de camarón y ricotta (1/2 Kg)",
+          "nombre": "Pasta rellena de espinaca y ricotta (1/2 Kg)",
           "descripcion": "",
-          "precio": 8990.0,
+          "precio": 7990.0,
           "imagen": "",
           "disponible": true
         },
@@ -118,16 +118,16 @@
           "disponible": true
         },
         {
-          "nombre": "Pasta rellena de espinaca y ricotta (1 Kg)",
+          "nombre": "Pasta rellena de camarón y ricotta (1 Kg)",
           "descripcion": "",
-          "precio": 13490.0,
+          "precio": 14490.0,
           "imagen": "",
           "disponible": true
         },
         {
-          "nombre": "Pasta rellena de espinaca y ricotta (1/2 Kg)",
+          "nombre": "Pasta rellena de camarón y ricotta (1/2 Kg)",
           "descripcion": "",
-          "precio": 7990.0,
+          "precio": 8990.0,
           "imagen": "",
           "disponible": true
         }
